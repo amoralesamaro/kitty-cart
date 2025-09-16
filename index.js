@@ -1,3 +1,4 @@
+// index.js
 import { app, auth } from "./auth.js";
 import {
     getDatabase,
@@ -5,9 +6,9 @@ import {
     push,
     onValue,
     remove,
-    off,
-} from "https://www.gstatic.com/firebasejs/10.12.1/firebase-database.js";
-import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.1/firebase-auth.js";
+    off
+} from "firebase/database";
+import { onAuthStateChanged } from "firebase/auth";
 
 // DB + UI
 const database = getDatabase(app);
@@ -27,6 +28,13 @@ addButtonElement?.addEventListener("click", function () {
 
     push(itemsInDB, inputValue);
     clearInputField();
+});
+
+inputField?.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.isComposing) {
+        e.preventDefault();
+        addButtonElement?.click();
+    }
 });
 
 // Live list (render logic unchanged)

@@ -1,11 +1,12 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.1/firebase-app.js";
+import { initializeApp } from "firebase/app";
 import {
     getAuth,
     GoogleAuthProvider,
     signInWithPopup,
     signOut,
-    onAuthStateChanged,
-} from "https://www.gstatic.com/firebasejs/10.12.1/firebase-auth.js";
+    onAuthStateChanged
+} from "firebase/auth";
+
 
 // your Firebase config
 export const firebaseConfig = {

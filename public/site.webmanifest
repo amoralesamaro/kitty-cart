@@ -1,6 +1,8 @@
 {
-    "name": "Add to Cart",
-    "short_name": "Add to Cart",
+    "name": "Kitty Cart",
+    "short_name": "KittyCart",
+    "start_url": "/",
+    "scope": "/",
     "icons": [
         {
             "src": "/android-chrome-192x192.png",

@@ -1,0 +1,11 @@
+{
+    "hosting": {
+        "site": "add-to-cart-e0a49",
+        "public": "dist",
+        "ignore": [
+            "firebase.json",
+            "**/.*",
+            "**/node_modules/**"
+        ]
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "projects": {
+        "default": "add-to-cart-e0a49"
+    },
+    "targets": {
+        "add-to-cart-e0a49": {
+            "hosting": {
+                "default": [
+                    "add-to-cart-e0a49"
+                ]
+            }
+        }
+    }
+}
