@@ -19,3 +19,9 @@ Live: https://kittycart.code904.com
 # Node 22 recommended
 npm install
 npm run start        # http://localhost:5173
+```
+## 🔑 Environment Setup
+Copy `.env.example` to `.env` and replace values with your Firebase project credentials:
+```bash
+cp .env.example .env
+

@@ -10,13 +10,13 @@ import {
 
 // your Firebase config
 export const firebaseConfig = {
-    apiKey: "AIzaSyCvrdV_Qsqf8DJmnaojy1--kEnzwgVNw0Y",
-    authDomain: "add-to-cart-e0a49.firebaseapp.com",
-    databaseURL: "https://add-to-cart-e0a49-default-rtdb.firebaseio.com",
-    projectId: "add-to-cart-e0a49",
-    storageBucket: "add-to-cart-e0a49.firebasestorage.app",
-    messagingSenderId: "814344039065",
-    appId: "1:814344039065:web:7766b0521fefe307b6e608",
+    apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+    authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+    databaseURL: import.meta.env.VITE_FIREBASE_DATABASE_URL,
+    projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+    storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+    messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+    appId: import.meta.env.VITE_FIREBASE_APP_ID,
 };
 
 // init app + auth
