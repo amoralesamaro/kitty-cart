@@ -4,6 +4,11 @@
 
 KittyCart keeps your shopping list in sync across devices. Type an item and press Enter to add it. Tap an item to remove it.
 
+<p align="center">
+  <img src="assets/shopping-list.png" width="260" alt="KittyCart with six groceries, an input and an Add to cart button">
+  <br><sub>Local preview with sample groceries</sub>
+</p>
+
 [Firebase Authentication](auth.js) handles Google sign-in. The [list code](index.js) listens for changes at `users/<uid>/items` in Firebase Realtime Database. When you switch accounts, it disconnects the previous listener and clears the list before loading the next one.
 
 ## Run locally
